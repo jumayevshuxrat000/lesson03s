@@ -1,0 +1,81 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #121212; 
+  color: #f5f5f5; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #1e1e1e;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  text-align: center;
+  border: 1px solid #2c2c2c;
+}
+
+#counter {
+  font-size: 54px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+button {
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0 12px;
+  transition: background 0.25s, transform 0.15s;
+}
+#startButton {
+  background: #4caf50;
+  color: white;
+}
+
+#startButton:hover {
+  background: #45a049;
+}
+
+#startButton:active {
+  transform: scale(0.96);
+}
+
+#stopButton {
+  background: #f44336;
+  color: white;
+}
+
+#stopButton:hover {
+  background: #d32f2f;
+}
+
+#stopButton:active {
+  transform: scale(0.96);
+}
+
+button:not(#startButton):not(#stopButton) {
+  background: #2a2a2a;
+  color: #f5f5f5;
+}
+
+button:not(#startButton):not(#stopButton):hover {
+  background: #3a3a3a;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+button:focus {
+  animation: pulse 0.4s ease-in-out;
+}
